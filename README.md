@@ -71,7 +71,7 @@ Our dataset covers 4,988 releases from 323 GitHub repositories. We detected 1,40
 - **[online_appendix.pdf](online_appendix.pdf)** describes dataset construction and validation (A–C), the comparison by dependency age and within projects (D), comparisons by PTM task and project size (E), and the study samples and library weights (F).
 - **[data_analysis/](data_analysis/)** contains manual validation decisions, documentation and rationale annotations, qualitative coding, and [Figures 6–11](data_analysis/result_figures/).
 - **[data_files/](data_files/)** contains the release pairs, snapshots, saved import evidence, change records, and inputs for the statistical analyses.
-- **[database/](database/)** documents the database and links to the [SQL archive on Zenodo](https://doi.org/10.5281/zenodo.19312247).
+- **[database/](database/)** documents the database and links to the [SQL archive on Zenodo](https://doi.org/10.5281/zenodo.19312246).
 - **[src/ptms/](src/ptms/)** collects project histories, extracts PTM references, and detects and validates changes.
 - **[src/libs/](src/libs/)** tracks library declarations, checks imports, applies manual corrections, and reproduces the RQ2 sample.
 - **[src/stat_tests/](src/stat_tests/)** implements dependency-age matching, paired tests, growth analysis, and conditional logistic regression for RQ1.
